@@ -119,6 +119,16 @@ out.decision = {
   recommend: best.trainGain > 0 && best.testEarlier.lo > 0 && best.testClosing.lo > 0,
 };
 
+// Added after the first run, so exploratory: what waiting for closing odds is worth on the same games.
+const pairs = withClosing.map((r) => ({ ...r, late: MARGIN.power(r.closing) }));
+const paired = (f) => { const w = weekly(pairs, f, boot); return { mean: w.mean, lo: w.lo, hi: w.hi }; };
+out.closingVersusEarlier = {
+  n: pairs.length,
+  pickRate: paired((r) => (top(r.late) === r.r ? 1 : 0) - pickHit(r)),
+  logLossGain: paired((r) => logLoss(r.p, r.r) - logLoss(r.late, r.r)),
+  picksChanged: pairs.filter((r) => top(r.late) !== top(r.p)).length / pairs.length,
+};
+
 // Simple rules people use, for scale.
 const rule = (f) => { const w = weekly(test, f, boot); return { rate: w.mean, lo: w.lo, hi: w.hi }; };
 out.simpleRules = { favourite: rule(pickHit), alwaysHome: rule(actual(0)), alwaysDraw: rule(actual(1)), alwaysAway: rule(actual(2)) };
@@ -153,7 +163,7 @@ for (const a of out.adjustments) {
   const f = (w) => `${(1000 * w.mean).toFixed(3)} (${(1000 * w.lo).toFixed(3)} to ${(1000 * w.hi).toFixed(3)})`;
   console.log(`${a.name.padEnd(34)} training ${(1000 * a.trainGain).toFixed(3)}  test ${f(a.testEarlier)}  closing ${f(a.testClosing)}  picks changed ${a.picksChanged}`);
 }
-console.log(out.decision);
+console.log(out.decision, out.closingVersusEarlier);
 console.log('\nTICKETS');
 for (const [k, t] of Object.entries(out.tickets)) {
   console.log(k, `${t.distinct} separate tickets over ${t.weeks} weeks`);

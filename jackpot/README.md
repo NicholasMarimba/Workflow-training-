@@ -29,3 +29,7 @@ For each match, set `closing` to the last `[1, X, 2]` decimal odds before that m
 - **Brier and log loss** score the full 1/X/2 forecast, and lower is better. Always saying one third each gives 0.667 and 1.099.
 - **Against the favourite** compares the picks with the closing favourite. Forecasts taken straight from bookmaker odds nearly always pick the favourite, so this says little until cards include adjustments.
 - One card of 17 matches proves nothing. A 5-point error in the picks takes about 370 matches, or 22 cards, to stand out from luck.
+
+## Backtest
+
+[`backtest/`](backtest/README.md) checks the method on past seasons. Its data and results are separate from the card log.
