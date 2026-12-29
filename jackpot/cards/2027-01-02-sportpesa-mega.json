@@ -1,0 +1,65 @@
+{
+  "id": "sportpesa-mega-2027-01-02",
+  "jackpot": "SportPesa Mega Jackpot",
+  "firstKickoff": "2027-01-02T18:00:00+03:00",
+  "stakeKsh": 99,
+  "bonusFrom": 12,
+  "notes": "Fixtures agree on three third-party sites but were not confirmed on SportPesa's own list. First kick-off is from twiga.ke. Some matches may be on 3 January.",
+  "fixtureSources": [
+    "https://twiga.ke/sportpesa-mega-jackpot-prediction/",
+    "https://www.jackpotkenya.com/2026/12/29/ksh-144m-sportpesa-mega-jackpot-predictions-in-kenya2-1-2027/",
+    "https://sokapedia.com/jackpots/sportpesa-mega-jackpot-predictions"
+  ],
+  "closingSource": null,
+  "matches": [
+    { "n": 1, "home": "Falkirk", "away": "Hibernian", "closing": null, "score": null },
+    { "n": 2, "home": "Northampton", "away": "Bristol Rovers", "closing": null, "score": null },
+    { "n": 3, "home": "Queen of the South", "away": "Alloa", "closing": null, "score": null },
+    { "n": 4, "home": "Forfar", "away": "Kelty Hearts", "closing": null, "score": null },
+    { "n": 5, "home": "Stirling Albion", "away": "Dumbarton", "closing": null, "score": null },
+    { "n": 6, "home": "Levante", "away": "Valencia", "closing": null, "score": null },
+    { "n": 7, "home": "Brest", "away": "Marseille", "closing": null, "score": null },
+    { "n": 8, "home": "Bournemouth", "away": "Aston Villa", "closing": null, "score": null },
+    { "n": 9, "home": "Dijon", "away": "Nantes", "closing": null, "score": null },
+    { "n": 10, "home": "Dunkerque", "away": "Boulogne", "closing": null, "score": null },
+    { "n": 11, "home": "Grenoble", "away": "Sochaux", "closing": null, "score": null },
+    { "n": 12, "home": "Rodez", "away": "Red Star", "closing": null, "score": null },
+    { "n": 13, "home": "Granada", "away": "Almería", "closing": null, "score": null },
+    { "n": 14, "home": "St Mirren", "away": "Aberdeen", "closing": null, "score": null },
+    { "n": 15, "home": "Cádiz", "away": "Albacete", "closing": null, "score": null },
+    { "n": 16, "home": "Moreirense", "away": "Viseu", "closing": null, "score": null },
+    { "n": 17, "home": "Málaga", "away": "Elche", "closing": null, "score": null }
+  ],
+  "forecasts": [
+    {
+      "madeAt": "2026-12-30T01:12:59+03:00",
+      "method": "At least two sets of bookmaker odds per match, margin removed, averaged. No adjustments. Published as whole percentages, so some rows add to 99 or 101.",
+      "doubles": [
+        { "n": 12, "cover": "12" },
+        { "n": 15, "cover": "12" },
+        { "n": 16, "cover": "12" },
+        { "n": 2, "cover": "12" },
+        { "n": 3, "cover": "12" }
+      ],
+      "rows": [
+        { "n": 1, "probs": [33, 27, 40], "pick": "2" },
+        { "n": 2, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
+        { "n": 3, "probs": [37, 26, 36], "pick": "1", "lowConfidence": true },
+        { "n": 4, "probs": [34, 27, 39], "pick": "2", "lowConfidence": true },
+        { "n": 5, "probs": [39, 26, 36], "pick": "1", "lowConfidence": true },
+        { "n": 6, "probs": [37, 28, 34], "pick": "1" },
+        { "n": 7, "probs": [36, 27, 37], "pick": "2", "lowConfidence": true },
+        { "n": 8, "probs": [42, 27, 31], "pick": "1" },
+        { "n": 9, "probs": [33, 29, 38], "pick": "2" },
+        { "n": 10, "probs": [40, 29, 32], "pick": "1" },
+        { "n": 11, "probs": [39, 31, 31], "pick": "1" },
+        { "n": 12, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true },
+        { "n": 13, "probs": [38, 28, 34], "pick": "1" },
+        { "n": 14, "probs": [40, 26, 34], "pick": "1" },
+        { "n": 15, "probs": [36, 28, 36], "pick": "1", "lowConfidence": true },
+        { "n": 16, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
+        { "n": 17, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true }
+      ]
+    }
+  ]
+}
