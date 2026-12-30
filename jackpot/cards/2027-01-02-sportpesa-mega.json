@@ -60,6 +60,36 @@
         { "n": 16, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
         { "n": 17, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true }
       ]
+    },
+    {
+      "madeAt": "2026-12-30T15:52:01+03:00",
+      "method": "Same method as the first forecast, rerun with the latest odds available. No adjustments. Published as whole percentages, so some rows add to 99 or 101.",
+      "doubles": [
+        { "n": 12, "cover": "12" },
+        { "n": 15, "cover": "12" },
+        { "n": 3, "cover": "12" },
+        { "n": 7, "cover": "12" },
+        { "n": 16, "cover": "12" }
+      ],
+      "rows": [
+        { "n": 1, "probs": [33, 27, 40], "pick": "2" },
+        { "n": 2, "probs": [36, 30, 34], "pick": "1", "lowConfidence": true },
+        { "n": 3, "probs": [37, 26, 36], "pick": "1", "lowConfidence": true },
+        { "n": 4, "probs": [34, 27, 39], "pick": "2", "lowConfidence": true },
+        { "n": 5, "probs": [38, 25, 36], "pick": "1", "lowConfidence": true },
+        { "n": 6, "probs": [37, 28, 35], "pick": "1" },
+        { "n": 7, "probs": [36, 27, 37], "pick": "2", "lowConfidence": true },
+        { "n": 8, "probs": [42, 27, 31], "pick": "1" },
+        { "n": 9, "probs": [33, 29, 38], "pick": "2" },
+        { "n": 10, "probs": [40, 29, 32], "pick": "1" },
+        { "n": 11, "probs": [38, 31, 31], "pick": "1" },
+        { "n": 12, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true },
+        { "n": 13, "probs": [38, 28, 34], "pick": "1" },
+        { "n": 14, "probs": [40, 26, 34], "pick": "1" },
+        { "n": 15, "probs": [36, 28, 36], "pick": "1", "lowConfidence": true },
+        { "n": 16, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
+        { "n": 17, "probs": [38, 27, 36], "pick": "1", "lowConfidence": true }
+      ]
     }
   ]
 }
