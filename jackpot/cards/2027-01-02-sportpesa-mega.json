@@ -60,6 +60,66 @@
         { "n": 16, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
         { "n": 17, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true }
       ]
+    },
+    {
+      "madeAt": "2026-12-30T15:52:01+03:00",
+      "method": "Same method as the first forecast, rerun with the latest odds available. No adjustments. Published as whole percentages, so some rows add to 99 or 101.",
+      "doubles": [
+        { "n": 12, "cover": "12" },
+        { "n": 15, "cover": "12" },
+        { "n": 3, "cover": "12" },
+        { "n": 7, "cover": "12" },
+        { "n": 16, "cover": "12" }
+      ],
+      "rows": [
+        { "n": 1, "probs": [33, 27, 40], "pick": "2" },
+        { "n": 2, "probs": [36, 30, 34], "pick": "1", "lowConfidence": true },
+        { "n": 3, "probs": [37, 26, 37], "pick": "1", "lowConfidence": true },
+        { "n": 4, "probs": [35, 27, 39], "pick": "2", "lowConfidence": true },
+        { "n": 5, "probs": [38, 25, 36], "pick": "1", "lowConfidence": true },
+        { "n": 6, "probs": [37, 28, 35], "pick": "1" },
+        { "n": 7, "probs": [36, 27, 37], "pick": "2", "lowConfidence": true },
+        { "n": 8, "probs": [42, 27, 31], "pick": "1" },
+        { "n": 9, "probs": [33, 29, 38], "pick": "2" },
+        { "n": 10, "probs": [40, 29, 32], "pick": "1" },
+        { "n": 11, "probs": [39, 31, 31], "pick": "1" },
+        { "n": 12, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true },
+        { "n": 13, "probs": [38, 28, 34], "pick": "1" },
+        { "n": 14, "probs": [40, 26, 34], "pick": "1" },
+        { "n": 15, "probs": [36, 28, 36], "pick": "1", "lowConfidence": true },
+        { "n": 16, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
+        { "n": 17, "probs": [38, 27, 36], "pick": "1", "lowConfidence": true }
+      ]
+    },
+    {
+      "madeAt": "2027-01-02T10:05:25+03:00",
+      "method": "Odds read on 2 January from twiga.ke (page updated 09:07 EAT) and Betfred (insights.betfred.com, 07:09 to 09:22 EAT). Match 16 uses bet365 via kickoff.co.uk (no timestamp) in place of Betfred. Margin removed by the power method, then averaged. No adjustments. Rounded to add to 100. Low confidence: top two within 4 points, or lower-league match with no team news. Earlier forecasts used other second sources, so small differences are not all odds movement.",
+      "doubles": [
+        { "n": 6, "cover": "12" },
+        { "n": 12, "cover": "12" },
+        { "n": 15, "cover": "12" },
+        { "n": 16, "cover": "12" },
+        { "n": 17, "cover": "12" }
+      ],
+      "rows": [
+        { "n": 1, "probs": [31, 27, 42], "pick": "2" },
+        { "n": 2, "probs": [37, 29, 34], "pick": "1", "lowConfidence": true },
+        { "n": 3, "probs": [41, 25, 34], "pick": "1", "lowConfidence": true },
+        { "n": 4, "probs": [33, 28, 39], "pick": "2", "lowConfidence": true },
+        { "n": 5, "probs": [41, 26, 33], "pick": "1", "lowConfidence": true },
+        { "n": 6, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
+        { "n": 7, "probs": [33, 26, 41], "pick": "2" },
+        { "n": 8, "probs": [42, 26, 32], "pick": "1" },
+        { "n": 9, "probs": [34, 28, 38], "pick": "2", "lowConfidence": true },
+        { "n": 10, "probs": [38, 28, 34], "pick": "1" },
+        { "n": 11, "probs": [38, 31, 31], "pick": "1" },
+        { "n": 12, "probs": [37, 27, 36], "pick": "1", "lowConfidence": true },
+        { "n": 13, "probs": [37, 30, 33], "pick": "1" },
+        { "n": 14, "probs": [40, 27, 33], "pick": "1" },
+        { "n": 15, "probs": [37, 28, 35], "pick": "1", "lowConfidence": true },
+        { "n": 16, "probs": [36, 29, 35], "pick": "1", "lowConfidence": true },
+        { "n": 17, "probs": [38, 27, 35], "pick": "1", "lowConfidence": true }
+      ]
     }
   ]
 }
